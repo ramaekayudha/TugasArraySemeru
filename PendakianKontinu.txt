@@ -1,0 +1,77 @@
+Pendakian Semeru – Mode Kontinu
+📖 Deskripsi
+Program ini mensimulasikan perjalanan pendaki menuju Puncak Mahameru menggunakan koordinat peta 6×12.
+Pendaki bergerak langkah demi langkah sesuai input string (L, R, U, D, r).
+
+L = Left (kiri)
+
+R = Right (kanan)
+
+U = Up (naik)
+
+D = Down (turun)
+
+r = Rest (istirahat di Pos tertentu)
+
+q = Quit (keluar dari simulasi)
+
+Pendaki memulai dari Pos Ranu Pane (P1) dengan tenaga awal yang ditentukan pengguna.
+Tujuan akhir adalah mencapai Puncak Mahameru (P).
+
+⚙️ Aturan Simulasi
+Tenaga berkurang 1 setiap kali bergerak.
+
+Istirahat (r) hanya sah di Pos: P2, P3, P4, P5, RK, TC → menambah tenaga +10.
+
+Jurang (X): jika pendaki masuk ke jurang, simulasi langsung berhenti dengan pesan:
+
+“Jalur anda salah, anda masuk ke jurang/blank 45”
+
+Keluar jalur: jika koordinat di luar peta, simulasi berhenti.
+
+Tenaga habis: simulasi berhenti dengan pesan gagal.
+
+Puncak Mahameru (P): jika tercapai, simulasi berhenti dengan pesan sukses.
+
+▶️ Cara Menjalankan
+Simpan file sebagai PendakianKontinu.java.
+
+Kompilasi dengan perintah:
+
+bash
+javac PendakianKontinu.java
+Jalankan program:
+
+bash
+java PendakianKontinu
+Masukkan tenaga awal (misalnya 12).
+
+Masukkan string langkah (misalnya LLLUrRRrUUU).
+
+📊 Contoh Input & Output
+Input:
+
+Kode
+Masukkan tenaga awal: 12
+Masukkan langkah (string L,R,U,D,r atau q untuk keluar): LLLUrRRrUUU
+Output (ringkas):
+
+Kode
+Langkah 1: Berjalan di Rute Perjalanan → tenaga 11
+Langkah 2: Berjalan di Rute Perjalanan → tenaga 10
+Langkah 3: Berjalan di Rute Perjalanan → tenaga 9
+Langkah 4: Sampai di Pos Ranu Kumbolo → tenaga 8
+Langkah 5: Istirahat di Pos Ranu Kumbolo → tenaga 18
+...
+Langkah 11: Sampai Puncak Mahameru → tenaga 14
+Selamat, Pendakian anda berhasil mencapai Puncak Mahameru!
+📌 Laporan Akhir
+Program akan menampilkan:
+
+Total langkah
+
+Total istirahat
+
+Posisi terakhir
+
+Tenaga tersisa
